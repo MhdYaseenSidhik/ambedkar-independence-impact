@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. B.R. Ambedkar — Architect of India's Social Revolution</title>
+<meta name="description" content="Explore Dr. B.R. Ambedkar's transformative impact on India's independence struggle — from the Mahad Satyagraha to drafting the Constitution.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+/* ── RESET & TOKENS ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --c-bg:#fafaf9;--c-surface:#fff;--c-surface-alt:#f5f3f0;
+  --c-text:#1c1917;--c-text-muted:#78716c;--c-text-inv:#fafaf9;
+  --c-accent:#1d4ed8;--c-accent-light:#dbeafe;--c-accent-dark:#1e3a8a;
+  --c-saffron:#f97316;--c-green:#16a34a;--c-blue:#1d4ed8;
+  --c-border:rgba(0,0,0,.08);
+  --c-hero-overlay:rgba(15,23,42,.72);
+  --font-sans:'Inter',system-ui,-apple-system,sans-serif;
+  --font-display:'Playfair Display',Georgia,serif;
+  --w-max:1200px;--w-narrow:820px;
+  --r-sm:6px;--r-md:12px;--r-lg:20px;
+  --shadow-sm:0 1px 3px rgba(0,0,0,.06);
+  --shadow-md:0 4px 16px rgba(0,0,0,.08);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --c-bg:#0c0a09;--c-surface:#1c1917;--c-surface-alt:#292524;
+    --c-text:#fafaf9;--c-text-muted:#a8a29e;--c-text-inv:#1c1917;
+    --c-accent:#60a5fa;--c-accent-light:#1e3a5f;--c-accent-dark:#93c5fd;
+    --c-border:rgba(255,255,255,.08);
+    --c-hero-overlay:rgba(0,0,0,.78);
+    --shadow-sm:0 1px 3px rgba(0,0,0,.3);
+    --shadow-md:0 4px 16px rgba(0,0,0,.4);
+  }
+}
+html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-sans);background:var(--c-bg);color:var(--c-text);line-height:1.7;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto;border-radius:var(--r-md)}
+a{color:var(--c-accent);text-decoration:none}
+a:hover{text-decoration:underline}
+::selection{background:var(--c-accent);color:#fff}
+
+/* ── HEADER / NAV ── */
+.site-header{position:sticky;top:0;z-index:100;background:var(--c-surface);border-bottom:1px solid var(--c-border);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:box-shadow .3s var(--ease)}
+.site-header.scrolled{box-shadow:var(--shadow-md)}
+.nav-inner{max-width:var(--w-max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 24px;height:60px}
+.nav-brand{font-family:var(--font-display);font-size:1.125rem;font-weight:700;color:var(--c-text);white-space:nowrap}
+.nav-links{display:flex;gap:4px;list-style:none;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{display:block;padding:8px 14px;font-size:.8125rem;font-weight:500;color:var(--c-text-muted);border-radius:var(--r-sm);white-space:nowrap;transition:color .2s,background .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--c-accent);background:var(--c-accent-light);text-decoration:none}
+.nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px;color:var(--c-text)}
+@media(max-width:860px){
+  .nav-links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--c-surface);border-bottom:1px solid var(--c-border);padding:8px 16px;box-shadow:var(--shadow-md)}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:block}
+}
+
+/* ── HERO ── */
+.hero{position:relative;min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;background:#0f172a}
+.hero-bg{position:absolute;inset:0;background:url('https://upload.wikimedia.org/wikipedia/commons/c/c3/Dr._Bhimrao_Ambedkar.jpg') center 15%/cover no-repeat;filter:grayscale(.3);opacity:.35}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,23,42,.5) 0%,rgba(15,23,42,.85) 100%)}
+.hero-content{position:relative;z-index:2;max-width:800px;padding:40px 24px}
+.hero-eyebrow{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c-saffron);margin-bottom:16px;padding:6px 16px;border:1px solid rgba(249,115,22,.4);border-radius:999px}
+.hero h1{font-family:var(--font-display);font-size:clamp(2.25rem,5vw,4rem);font-weight:800;color:#fff;line-height:1.15;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--c-saffron)}
+.hero-sub{font-size:clamp(1rem,2vw,1.25rem);color:rgba(255,255,255,.8);max-width:600px;margin:0 auto 32px;line-height:1.6}
+.hero-scroll{display:inline-flex;align-items:center;gap:8px;padding:12px 28px;background:var(--c-accent);color:#fff;font-weight:600;font-size:.9375rem;border-radius:999px;border:none;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s}
+.hero-scroll:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(29,78,216,.35);text-decoration:none;color:#fff}
+.hero-tricolor{position:absolute;bottom:0;left:0;right:0;height:6px;display:flex}
+.hero-tricolor span{flex:1}
+.hero-tricolor .tc-saffron{background:#f97316}
+.hero-tricolor .tc-white{background:#fff}
+.hero-tricolor .tc-green{background:#16a34a}
+
+/* ── SECTIONS ── */
+.section{padding:80px 24px}
+.section-inner{max-width:var(--w-max);margin:0 auto}
+.section-narrow{max-width:var(--w-narrow);margin:0 auto}
+.section-alt{background:var(--c-surface-alt)}
+.section-label{display:inline-block;font-size:.6875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c-accent);margin-bottom:12px}
+.section h2{font-family:var(--font-display);font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:800;line-height:1.2;margin-bottom:16px}
+.section h3{font-size:1.25rem;font-weight:700;margin-bottom:8px}
+.section p{margin-bottom:16px;color:var(--c-text);max-width:72ch}
+.section p.muted{color:var(--c-text-muted);font-size:.9375rem}
+.lead{font-size:1.125rem;line-height:1.75;color:var(--c-text-muted)}
+
+/* ── INTRO ── */
+.intro-grid{display:grid;grid-template-columns:1fr 340px;gap:48px;align-items:start}
+.intro-img{border-radius:var(--r-lg);box-shadow:var(--shadow-md);aspect-ratio:3/4;object-fit:cover}
+@media(max-width:768px){.intro-grid{grid-template-columns:1fr;gap:32px}.intro-img{max-width:320px;margin:0 auto}}
+
+/* ── PULL QUOTE ── */
+.pullquote{position:relative;margin:40px 0;padding:24px 32px;border-left:4px solid var(--c-saffron);background:var(--c-surface-alt);border-radius:0 var(--r-md) var(--r-md) 0}
+.pullquote p{font-family:var(--font-display);font-size:1.25rem;font-style:italic;line-height:1.6;color:var(--c-text);margin-bottom:8px}
+.pullquote cite{font-family:var(--font-sans);font-size:.8125rem;font-style:normal;color:var(--c-text-muted);font-weight:500}
+
+/* ── TIMELINE ── */
+.timeline{position:relative;padding:24px 0}
+.timeline::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--c-border);transform:translateX(-50%)}
+.tl-item{position:relative;display:flex;align-items:flex-start;margin-bottom:48px}
+.tl-item:last-child{margin-bottom:0}
+.tl-item:nth-child(odd){flex-direction:row-reverse}
+.tl-dot{position:absolute;left:50%;top:4px;width:16px;height:16px;border-radius:50%;background:var(--c-accent);border:3px solid var(--c-bg);transform:translateX(-50%);z-index:2;flex-shrink:0}
+.tl-card{width:calc(50% - 40px);background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-md);padding:20px 24px;box-shadow:var(--shadow-sm);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.tl-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.tl-year{font-size:.75rem;font-weight:700;color:var(--c-accent);letter-spacing:.06em;margin-bottom:4px}
+.tl-title{font-size:1rem;font-weight:700;line-height:1.35;margin-bottom:4px}
+.tl-desc{font-size:.875rem;color:var(--c-text-muted);line-height:1.55}
+@media(max-width:768px){
+  .timeline::before{left:20px}
+  .tl-item,.tl-item:nth-child(odd){flex-direction:row;padding-left:48px}
+  .tl-dot{left:20px}
+  .tl-card{width:100%}
+}
+
+/* ── CONTENT CARDS ── */
+.content-block{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-bottom:48px}
+.content-block.reverse{direction:rtl}
+.content-block.reverse>*{direction:ltr}
+.content-block img{border-radius:var(--r-lg);box-shadow:var(--shadow-md);aspect-ratio:4/3;object-fit:cover;width:100%}
+@media(max-width:768px){.content-block,.content-block.reverse{grid-template-columns:1fr;gap:24px}}
+
+/* ── STAT STRIP ── */
+.stat-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin:48px 0}
+.stat-card{background:var(--c-surface);border:1px solid var(--c-border);border-radius:var(--r-md);padding:24px;text-align:center;box-shadow:var(--shadow-sm)}
+.stat-card .num{font-family:var(--font-display);font-size:2.5rem;font-weight:800;color:var(--c-accent);line-height:1.1}
+.stat-card .label{font-size:.8125rem;color:var(--c-text-muted);margin-top:4px}
+
+/* ── BIBLIOGRAPHY ── */
+.bib-list{list-style:none;counter-reset:bib}
+.bib-list li{counter-increment:bib;padding:12px 0;border-bottom:1px solid var(--c-border);font-size:.875rem;line-height:1.6;color:var(--c-text-muted)}
+.bib-list li::before{content:'[' counter(bib) '] ';font-weight:700;color:var(--c-accent)}
+
+/* ── FOOTER ── */
+.site-footer{background:var(--c-surface);border-top:1px solid var(--c-border);padding:40px 24px;text-align:center}
+.site-footer p{font-size:.8125rem;color:var(--c-text-muted);max-width:600px;margin:0 auto}
+.footer-tricolor{height:4px;display:flex;margin-bottom:24px}
+.footer-tricolor span{flex:1}
+
+/* ── REVEAL ANIMATION ── */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<!-- HEADER -->
+<header class="site-header" id="top">
+  <nav class="nav-inner" aria-label="Main navigation">
+    <a href="#top" class="nav-brand">B.R. Ambedkar</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" role="list">
+      <li><a href="#intro">Introduction</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#caste">Caste Fight</a></li>
+      <li><a href="#mahad">Mahad</a></li>
+      <li><a href="#temple">Temple Entry</a></li>
+      <li><a href="#rtc">Round Table</a></li>
+      <li><a href="#constitution">Constitution</a></li>
+      <li><a href="#labor">Labor Rights</a></li>
+      <li><a href="#reform">Social Reform</a></li>
+      <li><a href="#sources">Sources</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero banner">
+  <div class="hero-bg" role="presentation"></div>
+  <div class="hero-overlay" role="presentation"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">1891 – 1956</span>
+    <h1>Dr. B.R. Ambedkar<br><em>Architect of India's Social Revolution</em></h1>
+    <p class="hero-sub">Scholar, jurist, and the chief architect of the Indian Constitution — his lifelong crusade against caste oppression reshaped a nation's conscience and its laws.</p>
+    <a href="#intro" class="hero-scroll">Explore His Legacy ↓</a>
+  </div>
+  <div class="hero-tricolor" role="presentation"><span class="tc-saffron"></span><span class="tc-white"></span><span class="tc-green"></span></div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section" id="intro">
+  <div class="section-inner">
+    <div class="intro-grid">
+      <div>
+        <span class="section-label">Introduction</span>
+        <h2>The Man Who Rewrote India's Social Contract</h2>
+        <p class="lead">Bhimrao Ramji Ambedkar (14 April 1891 – 6 December 1956) was born into the Mahar caste, classified as "Untouchable" under the Hindu caste hierarchy. Despite systemic barriers, his intellectual brilliance carried him from Mhow to Columbia University and the London School of Economics, making him among the most highly educated Indians of his era.</p>
+        <p>Returning to India, Ambedkar found that no amount of education could shield him from caste prejudice. This conviction — that political and legal rights, not mere goodwill, were the path to liberation — drove decades of activism, scholarship, and institution-building that fundamentally transformed India.</p>
+        <p>His contributions span the Mahad Satyagraha, temple entry movements, the Round Table Conferences, the drafting of the Indian Constitution, labor law reform, and a civilizational turn to Buddhism. He is universally honored as the <strong>"Father of the Indian Constitution"</strong> and was posthumously awarded the <strong>Bharat Ratna</strong> in 1990.</p>
+        <div class="pullquote">
+          <p>"I measure the progress of a community by the degree of progress which women have achieved."</p>
+          <cite>— Dr. B.R. Ambedkar</cite>
+        </div>
+      </div>
+      <img class="intro-img" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Dr._Bhimrao_Ambedkar.jpg" alt="Formal portrait of Dr. B.R. Ambedkar in suit and tie" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section section-alt" id="timeline">
+  <div class="section-inner">
+    <div style="text-align:center;margin-bottom:48px">
+      <span class="section-label">Milestones</span>
+      <h2>A Life of Relentless Purpose</h2>
+      <p class="lead" style="max-width:600px;margin:12px auto 0">Nineteen defining moments — from a Dalit child in Mhow to the architect of the world's longest constitution.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1891</span><div class="tl-title">Born in Mhow</div><div class="tl-desc">Born on 14 April into the Mahar caste in Mhow, Central Provinces, British India.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1913</span><div class="tl-title">Columbia University</div><div class="tl-desc">Receives Baroda State scholarship to study at Columbia University, New York.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1916</span><div class="tl-title">"Castes in India" Paper</div><div class="tl-desc">Presents seminal paper at Columbia; earns M.A. under John Dewey's mentorship.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1920</span><div class="tl-title">Mooknayak Newspaper</div><div class="tl-desc">Launches the fortnightly "Leader of the Silent" — giving voice to the oppressed.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1924</span><div class="tl-title">Bahishkrit Hitakarini Sabha</div><div class="tl-desc">Founds the Depressed Classes Welfare Association with the motto "Educate, Agitate, Organize."</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1927</span><div class="tl-title">Mahad Satyagraha</div><div class="tl-desc">Leads thousands to drink from Chavadar Tank; burns the Manusmriti on 25 December.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1930</span><div class="tl-title">Kalaram Temple Satyagraha</div><div class="tl-desc">Leads 15,000 Dalits to the gates of Kalaram Temple in Nashik, demanding the right to worship.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1930–31</span><div class="tl-title">Round Table Conferences</div><div class="tl-desc">Represents Depressed Classes in London; confronts Gandhi on the question of representation.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1932</span><div class="tl-title">Poona Pact</div><div class="tl-desc">Signs the Poona Pact — trading separate electorates for 148 reserved seats in joint electorates.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1935</span><div class="tl-title">Yeola Declaration</div><div class="tl-desc">"I was born a Hindu, but I will not die a Hindu" — announces intention to leave Hinduism.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1936</span><div class="tl-title">Independent Labour Party</div><div class="tl-desc">Founds the ILP; publishes the landmark text Annihilation of Caste.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1942</span><div class="tl-title">Labour Member, Viceroy's Council</div><div class="tl-desc">Appointed to the Viceroy's Executive Council; begins transforming India's labor laws.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1947</span><div class="tl-title">Chairman, Drafting Committee</div><div class="tl-desc">Appointed to draft India's Constitution; becomes the nation's first Law Minister.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1949</span><div class="tl-title">Constitution Adopted</div><div class="tl-desc">The Constitution is adopted on 26 November — now celebrated as Constitution Day.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1950</span><div class="tl-title">Republic Day</div><div class="tl-desc">The Constitution comes into effect on 26 January — the world's longest written constitution.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1951</span><div class="tl-title">Resigns as Law Minister</div><div class="tl-desc">Resigns over the government's failure to pass the Hindu Code Bill for women's rights.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1956</span><div class="tl-title">Buddhist Conversion</div><div class="tl-desc">Leads the largest mass conversion in history at Deekshabhoomi, Nagpur — 500,000+ followers.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1956</span><div class="tl-title">Mahaparinirvan</div><div class="tl-desc">Passes away on 6 December in Delhi. His legacy endures as the foundation of modern India.</div></div></div>
+      <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-card"><span class="tl-year">1990</span><div class="tl-title">Bharat Ratna</div><div class="tl-desc">Posthumously awarded India's highest civilian honor in recognition of his immense contributions.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CASTE DISCRIMINATION -->
+<section class="section" id="caste">
+  <div class="section-inner">
+    <span class="section-label">The Crucible</span>
+    <h2>Fight Against Caste Discrimination</h2>
+    <div class="content-block reveal">
+      <div>
+        <p>Born into the Mahar caste — classified as "Untouchable" — young Bhimrao experienced segregation from his earliest days. At the army school in Mhow, Dalit children sat outside the classroom on gunny sacks, forbidden from touching the communal water pitcher.</p>
+        <p>With the patronage of Maharaja Sayajirao Gaekwad III of Baroda, Ambedkar became one of the first Untouchables to earn a college degree. At Columbia University, he studied under John Dewey, whose pragmatist philosophy profoundly shaped his thinking. His seminal thesis <em>"Castes in India: Their Mechanism, Genesis, and Development"</em> (1916) argued that caste was sustained by endogamy enforced through social control of women.</p>
+        <p>Returning to India, he found that even a D.Sc. from the London School of Economics could not shield him from prejudice. Office peons threw files at his desk rather than hand them to him. These experiences confirmed his conviction: <strong>political and legal rights, not mere goodwill, were the path to liberation.</strong></p>
+        <div class="pullquote">
+          <p>"Unlike a drop of water which loses its identity when it joins the ocean, man does not lose his being in the society in which he lives."</p>
+          <cite>— Dr. B.R. Ambedkar</cite>
+        </div>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Dr._Babasaheb_Ambedkar_at_his_study_desk.jpg" alt="Dr. Ambedkar at his study desk surrounded by books" loading="lazy">
+    </div>
+    <div class="stat-strip reveal">
+      <div class="stat-card"><div class="num">1920</div><div class="label">Launched Mooknayak — "Leader of the Silent"</div></div>
+      <div class="stat-card"><div class="num">1924</div><div class="label">Founded Bahishkrit Hitakarini Sabha</div></div>
+      <div class="stat-card"><div class="num">3</div><div class="label">Words that changed India: Educate, Agitate, Organize</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MAHAD SATYAGRAHA -->
+<section class="section section-alt" id="mahad">
+  <div class="section-inner">
+    <span class="section-label">1927</span>
+    <h2>Mahad Satyagraha — The First Civil Rights Action</h2>
+    <div class="content-block reverse reveal">
+      <div>
+        <p>The Mahad Satyagraha of 1927 was a watershed moment — often called the first organized civil rights action by Dalits in modern India. Despite a 1924 resolution opening public water sources to Untouchables, the Chavadar Tank in Mahad remained barred to them in practice.</p>
+        <p>On <strong>20 March 1927</strong>, Ambedkar led approximately 10,000 Dalits in a disciplined march to the tank, where they drank water — asserting their legal and human right to a public resource. Caste Hindus retaliated violently, ritually "purifying" the tank with cow dung and cow urine.</p>
+        <p>On <strong>25 December 1927</strong>, Ambedkar convened a second conference. The gathering ceremonially burned the <em>Manusmriti</em> — the ancient text codifying caste hierarchy. Ambedkar drew an explicit parallel to the French Revolution's burning of feudal charters. The Mahad Satyagraha predated the Salt March by three years.</p>
+        <div class="pullquote">
+          <p>"We are not going to the Chavadar Tank to drink its water. We are going to assert that we too are human beings like others. It is a struggle for human rights."</p>
+          <cite>— Dr. B.R. Ambedkar, Mahad, 1927</cite>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="stat-card"><div class="num">10,000</div><div class="label">Dalits marched to Chavadar Tank</div></div>
+        <div class="stat-card"><div class="num">1927</div><div class="label">Manusmriti publicly burned</div></div>
+        <div class="stat-card"><div class="num">3 yrs</div><div class="label">Before the more famous Salt March</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLE ENTRY -->
+<section class="section" id="temple">
+  <div class="section-inner">
+    <span class="section-label">1930–1935</span>
+    <h2>Temple Entry Movements</h2>
+    <div class="content-block reveal">
+      <div>
+        <p>The <strong>Kalaram Temple Satyagraha</strong> in Nashik was one of the most significant temple entry movements in Indian history. On <strong>2 March 1930</strong>, Ambedkar led approximately 15,000 Dalits to the temple gates, demanding the right to enter and worship. The temple doors were slammed shut by caste Hindu priests.</p>
+        <p>The movement drew national attention and forced a public debate: could Hinduism survive if it continued to exclude a quarter of its adherents? While Gandhi advocated temple entry as reform within Hinduism, Ambedkar framed it as a matter of <strong>fundamental rights</strong> and questioned whether a religion requiring such appeals deserved the loyalty of those it oppressed.</p>
+        <p>The movements culminated in Ambedkar's famous <strong>Yeola Declaration</strong> on 13 October 1935 — a statement that sent shockwaves through Indian society and set the stage for his eventual conversion to Buddhism.</p>
+        <div class="pullquote">
+          <p>"I was born a Hindu, which was not in my power, but I will not die a Hindu, which is in my power."</p>
+          <cite>— Dr. B.R. Ambedkar, Yeola Conference, 1935</cite>
+        </div>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Deekshabhoomi.jpg" alt="Deekshabhoomi Memorial stupa in Nagpur, site of the 1956 Buddhist conversion" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ROUND TABLE CONFERENCES -->
+<section class="section section-alt" id="rtc">
+  <div class="section-inner">
+    <span class="section-label">1930–1932</span>
+    <h2>Round Table Conferences &amp; the Poona Pact</h2>
+    <div class="content-block reverse reveal">
+      <div>
+        <p>The Round Table Conferences became the arena for one of the most consequential political confrontations in Indian history — between Ambedkar and Gandhi — over the question of Untouchable representation in a future democratic India.</p>
+        <p>At the <strong>First Round Table Conference</strong> (1930), with Congress boycotting, Ambedkar made a powerful case that Untouchables were a distinct political community. He demanded <strong>separate electorates</strong> — constituencies where only Dalit voters would elect Dalit representatives.</p>
+        <p>At the Second Conference, Gandhi claimed to represent all of India, including Untouchables. Ambedkar challenged this directly. When the <strong>Communal Award</strong> (1932) granted separate electorates, Gandhi declared a fast-unto-death against it. Under enormous pressure, Ambedkar signed the <strong>Poona Pact</strong> on 24 September 1932 — trading separate electorates for 148 reserved seats within joint electorates.</p>
+        <div class="pullquote">
+          <p>"Gandhiji, I have no homeland. No Untouchable worth the name would be proud of this land."</p>
+          <cite>— Dr. B.R. Ambedkar to Gandhi, Second Round Table Conference, 1931</cite>
+        </div>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Ambedkar_at_the_Round_Table_Conference.jpg" alt="Dr. Ambedkar at the Round Table Conference in London, 1931" loading="lazy">
+    </div>
+    <div class="stat-strip reveal">
+      <div class="stat-card"><div class="num">3</div><div class="label">Round Table Conferences attended</div></div>
+      <div class="stat-card"><div class="num">148</div><div class="label">Reserved seats won via Poona Pact</div></div>
+      <div class="stat-card"><div class="num">1932</div><div class="label">Foundation of India's reservation policy</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSTITUTION -->
+<section class="section" id="constitution">
+  <div class="section-inner">
+    <span class="section-label">1947–1950</span>
+    <h2>Drafting the Indian Constitution</h2>
+    <div class="content-block reveal">
+      <div>
+        <p>On <strong>29 August 1947</strong>, Ambedkar was appointed Chairman of the Constitution Drafting Committee. Though the Committee had seven members, Ambedkar bore the principal burden of drafting. As historian Granville Austin wrote: <em>"Ambedkar was the first, and arguably the greatest, champion of the rights of the individual in the Constituent Assembly."</em></p>
+        <p>The Constitution bore his unmistakable imprint: <strong>Fundamental Rights</strong> (Part III), including the abolition of Untouchability under Article 17; <strong>Directive Principles</strong> laying out a vision of social and economic justice; <strong>reservations</strong> for Scheduled Castes and Tribes; and an <strong>independent judiciary</strong> with judicial review. He drew on constitutions from around the world but synthesized them into a uniquely Indian framework designed to dismantle the caste system through law.</p>
+        <p>In his final speech to the Constituent Assembly on 25 November 1949, Ambedkar issued prophetic warnings: he cautioned against "hero worship" in politics, warned that political democracy without social democracy would be unstable, and urged Indians to abandon the "grammar of anarchy."</p>
+        <div class="pullquote">
+          <p>"On the 26th of January 1950, we are going to enter into a life of contradictions. In politics we will have equality and in social and economic life we will have inequality… We must remove this contradiction at the earliest possible moment, or else those who suffer from inequality will blow up the structure of political democracy."</p>
+          <cite>— Dr. B.R. Ambedkar, Final Speech to the Constituent Assembly, 25 November 1949</cite>
+        </div>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Dr._Babasaheb_Ambedkar%2C_chairman_of_the_Drafting_Committee%2C_presenting_the_final_draft_of_the_Indian_Constitution_to_Dr._Rajendra_Prasad_on_25_November%2C_1949.jpg" alt="Dr. Ambedkar presenting the final draft of the Indian Constitution to Dr. Rajendra Prasad, 25 November 1949" loading="lazy">
+    </div>
+    <div class="stat-strip reveal">
+      <div class="stat-card"><div class="num">395</div><div class="label">Articles in the original Constitution</div></div>
+      <div class="stat-card"><div class="num">Art. 17</div><div class="label">Abolished Untouchability</div></div>
+      <div class="stat-card"><div class="num">26 Jan 1950</div><div class="label">Constitution came into effect</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LABOR RIGHTS -->
+<section class="section section-alt" id="labor">
+  <div class="section-inner">
+    <span class="section-label">1936–1946</span>
+    <h2>Labor Rights Advocacy</h2>
+    <div class="content-block reverse reveal">
+      <div>
+        <p>Ambedkar's contributions to labor rights are among his most consequential yet least recognized achievements. In 1936, he founded the <strong>Independent Labour Party</strong>, explicitly linking the cause of Dalits with the working class. In the 1937 Bombay elections, the ILP won 15 seats.</p>
+        <p>As <strong>Labour Member of the Viceroy's Executive Council</strong> (1942–1946), he transformed India's labor landscape: amending the Indian Factories Act, championing <strong>equal pay for equal work</strong> regardless of gender, establishing <strong>employment exchanges</strong>, and convening tripartite labor conferences.</p>
+        <p>Most significantly, Ambedkar established the <strong>8-hour workday</strong> as the legal standard in India, bringing the country in line with ILO conventions. He oversaw the creation of frameworks for workers' compensation, minimum wages, and provident funds — the foundation of India's post-independence labor law architecture.</p>
+        <div class="pullquote">
+          <p>"Democracy is not merely a form of government. It is primarily a mode of associated living, of conjoint communicated experience."</p>
+          <cite>— Dr. B.R. Ambedkar</cite>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:24px">
+        <div class="stat-card"><div class="num">8 hrs</div><div class="label">Established the 8-hour workday</div></div>
+        <div class="stat-card"><div class="num">15</div><div class="label">ILP seats won in 1937 Bombay elections</div></div>
+        <div class="stat-card"><div class="num">1942–46</div><div class="label">Labour Member, Viceroy's Council</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL REFORM -->
+<section class="section" id="reform">
+  <div class="section-inner">
+    <span class="section-label">Legacy</span>
+    <h2>Broader Social Reforms</h2>
+    <div class="content-block reveal">
+      <div>
+        <h3>Education as Liberation</h3>
+        <p>Ambedkar placed education first in his famous exhortation. In 1945, he founded the <strong>People's Education Society</strong>, establishing <strong>Siddharth College</strong> in Bombay and <strong>Milind College</strong> in Aurangabad — among the first institutions in India to actively recruit students from Scheduled Castes and Tribes.</p>
+        <h3>The Hindu Code Bill</h3>
+        <p>As India's first Law Minister, Ambedkar championed the <strong>Hindu Code Bill</strong> — granting women the right to divorce, abolishing polygamy, establishing women's right to inheritance, and outlawing caste-based discrimination in marriage. Its failure to pass in full was his primary reason for resigning.</p>
+        <h3>The Buddhist Conversion</h3>
+        <p>On <strong>14 October 1956</strong>, at Deekshabhoomi in Nagpur, Ambedkar led an estimated 500,000–600,000 followers in the largest mass religious conversion in recorded history. His <strong>Navayana</strong> ("New Vehicle") Buddhism was a socially engaged philosophy — rational, egalitarian, and revolutionary.</p>
+        <div class="pullquote">
+          <p>"I like the religion that teaches liberty, equality, and fraternity."</p>
+          <cite>— Dr. B.R. Ambedkar</cite>
+        </div>
+      </div>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Ambedkar_Memorial%2C_Lucknow_01.jpg" alt="Ambedkar Memorial in Lucknow — one of many statues honoring Dr. Ambedkar across India" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- BIBLIOGRAPHY -->
+<section class="section section-alt" id="sources">
+  <div class="section-inner section-narrow">
+    <span class="section-label">References</span>
+    <h2>Bibliography &amp; Sources</h2>
+    <p class="muted" style="margin-bottom:24px">Scholarly works, primary sources, and official documents consulted for this page.</p>
+    <ol class="bib-list reveal">
+      <li>Keer, Dhananjay. <em>Dr. Ambedkar: Life and Mission</em>. Popular Prakashan, 1954 (4th ed. 1990).</li>
+      <li>Jaffrelot, Christophe. <em>Dr. Ambedkar and Untouchability: Analysing and Fighting Caste</em>. Permanent Black, 2005.</li>
+      <li>Ambedkar, B.R. "Castes in India: Their Mechanism, Genesis, and Development." Paper presented at Columbia University, 9 May 1916. In <em>Writings and Speeches</em>, Vol. 1, Government of Maharashtra.</li>
+      <li>Zelliot, Eleanor. <em>Ambedkar's World: The Making of Babasaheb and the Dalit Movement</em>. Navayana, 2013.</li>
+      <li>Omvedt, Gail. <em>Ambedkar: Towards an Enlightened India</em>. Penguin Books India, 2004.</li>
+      <li>Rodrigues, Valerian (ed.). <em>The Essential Writings of B.R. Ambedkar</em>. Oxford University Press, 2002.</li>
+      <li>Zelliot, Eleanor. <em>From Untouchable to Dalit: Essays on the Ambedkar Movement</em>. Manohar, 1992.</li>
+      <li>Austin, Granville. <em>The Indian Constitution: Cornerstone of a Nation</em>. Oxford University Press, 1966.</li>
+      <li>Austin, Granville. <em>Working a Democratic Constitution: A History of the Indian Experience</em>. Oxford University Press, 1999.</li>
+      <li>Ambedkar, B.R. <em>What Congress and Gandhi Have Done to the Untouchables</em>. Thacker &amp; Co., 1945.</li>
+      <li>Ambedkar, B.R. <em>States and Minorities</em>. Thacker &amp; Co., 1947.</li>
+      <li>Thorat, Sukhadeo, and Narender Kumar (eds.). <em>B.R. Ambedkar: Perspectives on Social Exclusion and Inclusive Policies</em>. Oxford University Press, 2008.</li>
+      <li>Ambedkar, B.R. <em>The Buddha and His Dhamma</em>. Siddharth College Publications, 1957 (posthumous).</li>
+      <li>Queen, Christopher S. "Dr. Ambedkar and the Hermeneutics of Buddhist Liberation." In <em>Engaged Buddhism</em>, SUNY Press, 1996.</li>
+      <li>Omvedt, Gail. <em>Buddhism in India: Challenging Brahmanism and Caste</em>. Sage Publications, 2003.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-tricolor"><span class="tc-saffron"></span><span class="tc-white"></span><span class="tc-green"></span></div>
+  <p><strong>Jai Bhim.</strong> This page is a tribute to Dr. Babasaheb Ambedkar's enduring legacy. All images are from Wikimedia Commons (public domain / CC BY-SA). Content sourced from the scholarly works listed in the bibliography.</p>
+</footer>
+
+<script>
+/* ── Mobile nav toggle ── */
+const toggle = document.querySelector('.nav-toggle');
+const links = document.querySelector('.nav-links');
+toggle.addEventListener('click', () => {
+  const open = links.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  links.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+}));
+
+/* ── Sticky header shadow ── */
+const header = document.querySelector('.site-header');
+const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 10);
+window.addEventListener('scroll', onScroll, {passive: true});
+onScroll();
+
+/* ── Active nav link ── */
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(l => l.classList.remove('active'));
+      const active = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if (active) active.classList.add('active');
+    }
+  });
+}, {rootMargin: '-40% 0px -55% 0px'});
+sections.forEach(s => observer.observe(s));
+
+/* ── Reveal on scroll ── */
+const reveals = document.querySelectorAll('.reveal');
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObs.unobserve(e.target);
+    }
+  });
+}, {threshold: 0.12});
+reveals.forEach(el => revealObs.observe(el));
+</script>
+</body>
+</html>
