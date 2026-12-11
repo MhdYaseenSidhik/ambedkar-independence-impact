@@ -42,6 +42,8 @@ body{font-family:var(--font-sans);background:var(--c-bg);color:var(--c-text);lin
 img{display:block;max-width:100%;height:auto;border-radius:var(--r-md)}
 a{color:var(--c-accent);text-decoration:none}
 a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--c-accent);outline-offset:3px;border-radius:var(--r-sm)}
+:focus:not(:focus-visible){outline:none}
 ::selection{background:var(--c-accent);color:#fff}
 
 /* ── HEADER / NAV ── */
@@ -171,6 +173,7 @@ a:hover{text-decoration:underline}
   </nav>
 </header>
 
+<main>
 <!-- HERO -->
 <section class="hero" aria-label="Hero banner">
   <div class="hero-bg" role="presentation"></div>
@@ -251,7 +254,7 @@ a:hover{text-decoration:underline}
           <cite>— Dr. B.R. Ambedkar</cite>
         </div>
       </div>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Dr._Babasaheb_Ambedkar_at_his_study_desk.jpg" alt="Dr. Ambedkar at his study desk surrounded by books" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Dr_Babasaheb_Ambedkar_reading_a_book.jpg" alt="Dr. Ambedkar reading a book, surrounded by his extensive personal library" loading="lazy">
     </div>
     <div class="stat-strip reveal">
       <div class="stat-card"><div class="num">1920</div><div class="label">Launched Mooknayak — "Leader of the Silent"</div></div>
@@ -300,7 +303,7 @@ a:hover{text-decoration:underline}
           <cite>— Dr. B.R. Ambedkar, Yeola Conference, 1935</cite>
         </div>
       </div>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Deekshabhoomi.jpg" alt="Deekshabhoomi Memorial stupa in Nagpur, site of the 1956 Buddhist conversion" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/de/Deekshabhoomi%2C_Nagpur_in_India.jpg" alt="Deekshabhoomi Memorial stupa in Nagpur, site of the 1956 Buddhist conversion" loading="lazy">
     </div>
   </div>
 </section>
@@ -320,7 +323,7 @@ a:hover{text-decoration:underline}
           <cite>— Dr. B.R. Ambedkar to Gandhi, Second Round Table Conference, 1931</cite>
         </div>
       </div>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Ambedkar_at_the_Round_Table_Conference.jpg" alt="Dr. Ambedkar at the Round Table Conference in London, 1931" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Dr._Ambedkar_among_the_delegates_at_the_Round_Table_Conference_at_London_%281930-1931%29.jpg" alt="Dr. Ambedkar among the delegates at the Round Table Conference in London, 1930–1931" loading="lazy">
     </div>
     <div class="stat-strip reveal">
       <div class="stat-card"><div class="num">3</div><div class="label">Round Table Conferences attended</div></div>
@@ -345,7 +348,7 @@ a:hover{text-decoration:underline}
           <cite>— Dr. B.R. Ambedkar, Final Speech to the Constituent Assembly, 25 November 1949</cite>
         </div>
       </div>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Dr._Babasaheb_Ambedkar%2C_chairman_of_the_Drafting_Committee%2C_presenting_the_final_draft_of_the_Indian_Constitution_to_Dr._Rajendra_Prasad_on_25_November%2C_1949.jpg" alt="Dr. Ambedkar presenting the final draft of the Indian Constitution to Dr. Rajendra Prasad, 25 November 1949" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/86/A_Constituent_Assembly_of_India_meeting_in_1950.jpg" alt="A Constituent Assembly of India meeting in 1950 — the body that adopted the Constitution drafted under Dr. Ambedkar's chairmanship" loading="lazy">
     </div>
     <div class="stat-strip reveal">
       <div class="stat-card"><div class="num">395</div><div class="label">Articles in the original Constitution</div></div>
@@ -397,7 +400,7 @@ a:hover{text-decoration:underline}
           <cite>— Dr. B.R. Ambedkar</cite>
         </div>
       </div>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Ambedkar_Memorial%2C_Lucknow_01.jpg" alt="Ambedkar Memorial in Lucknow — one of many statues honoring Dr. Ambedkar across India" loading="lazy">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Night_View_of_the_Ambedkar_Memorial_at_Lucknow.jpg" alt="Night view of the Ambedkar Memorial Park in Lucknow — one of many monuments honoring Dr. Ambedkar across India" loading="lazy">
     </div>
   </div>
 </section>
@@ -427,6 +430,8 @@ a:hover{text-decoration:underline}
     </ol>
   </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 <footer class="site-footer">
